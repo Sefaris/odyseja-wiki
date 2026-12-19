@@ -6,7 +6,8 @@ slug: /solucja/rozdzial-vii/
 
 ## Najważniejsze informacje {#najwazniejsze-informacje}
 
-- Warto na starcie zabić Baal Handshara (szybsza podróż smokiem po wyspie i mapa), a następnie potem udać się w głąb dworu. Jak wychodzimy ze statku to należy skręcić w prawo i trzymać się długiej, wąskiej ścieżki. W końcu trafimy na twierdzę, w której znajdziemy wroga.
+- Jeśli chcemy przejść zadania w kolejności z dziennika, najpierw wchodzimy w głąb świątyni i pokonujemy Sinistera. Potem szukamy [tajnej drogi do wyspy](/solucja/rozdzial-vii/#tajna-droga-do-wyspy).
+- Możemy też od razu ruszyć do twierdzy Baal Handshara. Po zejściu ze statku skręcamy w prawo i trzymamy się długiej, wąskiej ścieżki. Dzięki temu wcześniej zdobędziemy mapę i będziemy mogli szybciej podróżować po wyspie na grzbiecie smoka. W tym wariancie już przy odkryciu twierdzy zaliczymy „Tajną drogę do wyspy”, więc po walce z Sinisterem zadanie nie pojawi się ponownie.
 
 ## Irdorath {#irdorath}
 
@@ -14,35 +15,38 @@ slug: /solucja/rozdzial-vii/
 
 #### Nieumarły mag {#nieumarly-mag}
 
-Zadanie dostajemy jeszcze w grobowcu w Varancie. Kończy się zabijając maga.
+Zadanie otrzymujemy jeszcze w grobowcu w Varancie. Na Irdorath pokonujemy Baal Handshara w jego [twierdzy](/solucja/rozdzial-vii/#czarna-moc) i zabijamy [pięć młodych smoków](/solucja/rozdzial-vii/#smoki). Wracamy na statek i w rozmowie z Lordem Baldwinem wybieramy **„Wróg został pokonany.”** Ten meldunek kończy zarówno „Nieumarłego maga”, jak i [Smocze jaja](/solucja/rozdzial-vii/#smocze-jaja).
 
 #### Tajna droga do wyspy {#tajna-droga-do-wyspy}
 
-Idąc w głąb wyspy (za miejsce gdzie bezimienny pokonał smoka ożywieńca) będziemy przechodzić przez teleporty. Teleportując się przez ostatni kamień teleportacyjny należy wrócić na statek, przy okazji wykonując zadanie [Zdrada Ganeluna](/solucja/rozdzial-vii/#zdrada-ganeluna) (druga droga prowadzi do twierdzy maga)
+W głębi świątyni zabijamy Władcę Kości Sinistera. Kończymy w ten sposób zadanie [Świątynia Beliara](/solucja/rozdzial-vi/#swiatynia-beliara) i rozpoczynamy poszukiwania tajnej drogi, o ile nie odkryliśmy już twierdzy.
+
+Za miejscem, w którym Bezimienny pokonał smoka ożywieńca, korzystamy z kolejnych teleportów. Po przejściu przez ostatni z nich możemy ruszyć w stronę statku i przy okazji zająć się [Zdradą Ganeluna](/solucja/rozdzial-vii/#zdrada-ganeluna). Odkrycie skrótu do statku daje tylko wpis w dzienniku. Drugą drogą docieramy do **twierdzy Baal Handshara**. To jej odkrycie kończy zadanie.
 
 #### Smoki {#smoki}
 
-Zadanie polega na zabiciu wszystkich smoków. Zameldować o tym Baldwinowi możemy jednak dopiero, po zabiciu Baal Handshara i zdobyciu jaj smoków. Każdy ze smoków jest po przejściu przez teleport. Dlatego po przetelepowaniu się, warto poszukać smoka, a następnie wejść do kolejnego kamienia teleportacyjnego.
+Na wyspie polujemy na **pięć młodych smoków**. Po każdym przejściu przez teleport przeszukujemy okolicę, zanim skorzystamy z następnego. Przy okazji zbieramy [smocze jaja](/solucja/rozdzial-vii/#smocze-jaja). Zadanie kończy się wraz ze śmiercią piątego smoka.
 
 #### Smocze jaja {#smocze-jaja}
 
-Lord Baldwin prosi nas o zebranie wszystkich (40) smoczych jaj na wyspie. Większość jaj znajdziemy przy smokach. Niektóre jednak są porozrzucane po wyspie.
+Lord Baldwin prosi nas o zebranie wszystkich **40 smoczych jaj**. Większość znajdziemy w pobliżu smoków, pozostałych szukamy na całej wyspie. Gdy zbierzemy komplet, dostaniemy wpis w dzienniku. Zadanie zamykamy podczas [meldunku o pokonaniu wroga](/solucja/rozdzial-vii/#nieumarly-mag). Baldwin przyjmie go również wtedy, gdy brakuje nam części jaj.
 
 #### Czarna moc {#czarna-moc}
 
-Zadanie rozpoczyna się po dotarciu do twierdzy Baal Handshara i kończy się po zabiciu go.
+Zadanie rozpoczynamy, gdy odkryjemy twierdzę Baal Handshara. Wchodzimy do środka i zabijamy go. Jego śmierć kończy „Czarną moc”.
 
 #### Zdrada Ganeluna {#zdrada-ganeluna}
 
-Gdy przechodzimy przez ostatni teleport na wyspie trafiamy na Ganeluna. Okazuje się, że jest zdrajcą. Po pokonaniu go należy zameldować o tym Lordowi Baldwinowi.
+Po przejściu przez ostatni teleport na wyspie spotykamy Ganeluna. Okazuje się, że jest zdrajcą. Pokonujemy go i informujemy o tym Lorda Baldwina.
 
 ## Athanos {#athanos}
 
 #### Tęsknota za domem {#tesknota-za-domem}
 
-Przed wyruszeniem do króla w Vengardzie, wpierw płyniemy z powrotem na Athanos, by upewnić się, że wszystko tam w porządku. Przede wszystkim rozmawiamy z Juttą, Sejanem, Ralfem, Klausem i oczywiście Charlotte oraz Fredem.
+Przed wyprawą do króla w Vengardzie wracamy na Athanos, żeby upewnić się, że wszystko jest w porządku. Rozmawiamy z Juttą, Sejanem, Ralfem, Klausem, Charlotte i Fredem.
 
 ## Vengard {#vengard}
 
 #### Raport dla króla {#raport-dla-krola}
-Po zabiciu Baal Handshar'a udajemy się do Vengardu i zdajemy raport. W tym momencie możemy zakończyć moda lub wrócić na inne wyspy w celu dokończenia questów.
+
+Po zwycięstwie na Irdorath płyniemy do Vengardu i zdajemy raport królowi. Możemy wtedy zakończyć grę albo wrócić na inne wyspy, żeby dokończyć pozostałe zadania.

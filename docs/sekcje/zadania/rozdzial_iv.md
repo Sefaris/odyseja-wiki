@@ -36,7 +36,7 @@ Teleportujemy się do sali tronowej króla za pomocą runy otrzymanej od Baldwin
 
 #### Zlecenie zarządcy {#zlecenie-zarzadcy}
 
-Zarządca potrzebuje 10 skrzyń z rudą, 30 bochenków chleba, 300 bełtów, 20 eliksirów leczniczych (konkretnie „Eliksir leczniczy”, `ItPo_Health_03`) i 20 zwojów kuli ognia. Jest to dodatkowa dostawa, po przekazaniu skrzyń przewiezionych dla króla.
+Po przekazaniu skrzyń przewiezionych dla króla przygotowujemy dla zarządcy dodatkową dostawę. Zbieramy 10 skrzyń z rudą, 30 bochenków chleba, 300 bełtów, 20 eliksirów leczniczych i 20 zwojów kuli ognia. Wybieramy mikstury o nazwie „Eliksir leczniczy”. Potrzebujemy **20 zwojów jednego rodzaju**. Jeśli mamy po 10 zwojów dwóch odmian kuli ognia, zarządca nie przyjmie zamówienia. Za dostawę otrzymujemy 1200 sztuk złota.
 
 #### Sztorm {#sztorm}
 
@@ -150,11 +150,13 @@ Zadanie informacyjne, które kończy się po wypłynięciu z wyspy.
 
 #### Bagienna febra {#bagienna-ferba}
 
-Na bagnach dopada nas gorączka, więc udajemy się do Halvara, który odsyła nas do Wulfiasa. Niestety, mag pokładowy nie ma odpowiedniego lekarstwa. Uleczyć nas może dopiero Merkurius w Varancie lub mikstura kupiona od Bachala.
+Gdy na bagnach dopada nas gorączka, rozmawiamy z Halvarem. Odsyła nas do Wulfiasa, ale mag pokładowy nie ma lekarstwa. Choroba ogranicza naszą bieżącą manę do 20 punktów.
+
+U Bachala kupujemy „Lekarstwo na bagienną gorączkę”. Po wypiciu mikstury kończymy zadanie i zyskujemy na stałe **3 punkty maksymalnej many**. Możemy też poprosić o pomoc Merkuriusa w Varancie. Wtedy również kończymy zadanie, ale tracimy okazję do zdobycia premii.
 
 :::warning Uwaga
 
-Po złapaniu ferby najlepiej wczytać grę, ponieważ choroba ustawia manę na poziomie 20 punktów, niezależnie od naszej maksymalnej wartości.
+Jeśli zależy nam na premii, najpierw sięgamy po miksturę Bachala. Sagitta i Amenofis mogą usunąć ograniczenie many, choć zadanie pozostanie aktywne. W takim przypadku lekarstwo może już nie zadziałać.
 
 :::
 
@@ -211,7 +213,31 @@ Na koniec udajemy się do Haralda i powiadamiamy go o naszym sukcesie.
 
 #### Gildia Złodziei {#gildia-zlodziei}
 
-Po oszczędzeniu Rengaru podczas misji [Złoto Jory](/solucja/rozdzial-iii/#zloto-jory), możemy dołączyć (lub odrzucić ofertę) do gildii złodziei. Jeżeli zdecydujemy się dołączyć w rozdziale 3 możemy wykonać tylko [Plan Rengaru](/solucja/rozdzial-iii/#plan-rengaru). Więcej zadań odblokujemy dopiero w rozdziale 4 od Nagura. Dodatkowym wymogiem jest wyzwolenie miasta. Dodatkowe zadania w 4 rozdziale to: [Skarbiec miasta Khorinis](/solucja/rozdzial-iv/#skarbiec-miasta-khorinis) [Piwnica koszar](/solucja/rozdzial-iv/#piwnica-koszar) [Włamanie do Lutero](/solucja/rozdzial-iv/#wlamanie-do-lutero) (po tym zadaniu mamy alternatywną ścieżkę zadań - [Pomiędzy złodziejami](/solucja/rozdzial-iv/#pomiedzy-zlodziejami) - po czym zadanie z gildią złodziei może się wcześniej zakończyć), po której ogarniają nas wyrzuty sumienia i możemy wydać gildię Lordowi Andre. Ten jednak nie ma czasu, więc udajemy się z tym do Wambo i twoim zadaniem będzie znaleźć tożsamość [przywódcy](/solucja/rozdzial-iv/#gildia-zlodziei) oraz [pasera](/solucja/rozdzial-v/#paser). Będziecie się spotykać po godzinie 20:00, w jaskini z teleportem obok cmentarza Martwej Harpii. [Specjalna ryba](/solucja/rozdzial-iv/#specjalna-ryba), [Kryjówka przemytników](/solucja/rozdzial-iv/#jaskinia-przemytnikow), [Kontrabanda](/solucja/rozdzial-iv/#kontrabanda), [Grzyby dla Krugera](/solucja/rozdzial-iv/#grzyby-dla-gospodarza), [Tania ryżówka](/solucja/rozdzial-iv/#tania-ryzowka), [Kusząca propozycja](/solucja/rozdzial-iv/#kuszaca-propozycja), [Krwawe puchary](/solucja/rozdzial-iv/#krwawe-puchary), [Bart sprawia kłopoty](/solucja/rozdzial-iv/#bart-sprawia-problemy), [Test odwagi](/solucja/rozdzial-iv/#test-odwagi), [Topór bandyty”](/solucja/rozdzial-iv/#topor-bandyty). Po wykonaniu zadań dla przemytników dostaniemy od Nagura zadanie [Okradnięcie Lorda Andre](/solucja/rozdzial-v/#okradniecie-lorda-andre). Kolejne zadania dostaniemy dopiero w 5 rozdziale, a dokładniej po odblokowaniu dostępu do [Aszdod](/solucja/rozdzial-v/#aszdodvarant). Nagur powie nam, że [szef przemytników oczekuje](/solucja/rozdzial-iv/#gildia-zlodziei) na nas w ich kryjówce. Spotykamy tam Booze’a, któremu wcześniej wręczyliśmy piwo w kanalizacji. Twoim zadaniem obecnie jest zabicie wszystkich. Z ciała szefa przemytników zabieramy klucz do kufra oraz drzwi do jego pokoju. Dom znajduje się w przejściu do części gdzie mieszka Lutero i Salandril. Na piętrze znajduje się szafka, a na jej boku przycisk, który otwiera przejście na poddasze. Znajduje się tam skrzynia zawierająca notatkę mówiąca o tym, że Gerbrandt jest paserem. Mówimy o tym Wambo, który wysyła nas do Lorda Andre. Pozwala on nam na aresztowanie Gerbrandta, po czym wracamy do Andre i odbieramy nagrodę. Przy okazji w domu mogliśmy rozpocząć, po przeczytaniu notatki, zadanie [Zamknięty pokó](/solucja/rozdzial-v/#zamkniety-pokoj)j”
+Jeśli oszczędziliśmy Rengaru w zadaniu [Złoto Jory](/solucja/rozdzial-iii/#zloto-jory), możemy przyjąć propozycję dołączenia do gildii lub ją odrzucić. W III rozdziale wykonujemy [Plan Rengaru](/solucja/rozdzial-iii/#plan-rengaru). Kolejne zlecenia Nagura dostajemy od IV rozdziału po wyzwoleniu miasta.
+
+Warto też odwiedzić Mike’a i zajrzeć do [piwnicy koszar](/solucja/rozdzial-iv/#piwnica-koszar). Jeśli planujemy obrabować [skarbiec miasta Khorinis](/solucja/rozdzial-iv/#skarbiec-miasta-khorinis), z kradzieżą klucza Gekarda musimy poczekać do V rozdziału.
+
+Po zadaniu [Włamanie do Lutero](/solucja/rozdzial-iv/#wlamanie-do-lutero) wybieramy, komu pomożemy.
+
+- **Gildia.** Zachowujemy tajemnicę Nagura. Dalszy przebieg tej ścieżki opisuje zadanie [Pomiędzy złodziejami](/solucja/rozdzial-iv/#pomiedzy-zlodziejami).
+- **Straż.** Zgłaszamy się do Lorda Andre, a następnie do Wamba. Mamy ustalić tożsamość [przywódcy gildii](/solucja/rozdzial-iv/#gildia-zlodziei) i [pasera](/solucja/rozdzial-v/#paser). Z Wambem spotykamy się wieczorem w jaskini ze starym teleportem pod miastem, między 19.50 a 22.00.
+
+Wątek przemytników rozpoczynamy od zadań [Specjalna ryba](/solucja/rozdzial-iv/#specjalna-ryba) i [Jaskinia przemytników](/solucja/rozdzial-iv/#jaskinia-przemytnikow). W kryjówce możemy podjąć się kolejnych zleceń.
+
+- [Kontrabanda](/solucja/rozdzial-iv/#kontrabanda)
+- [Grzyby dla gospodarza](/solucja/rozdzial-iv/#grzyby-dla-gospodarza)
+- [Tania ryżówka](/solucja/rozdzial-iv/#tania-ryzowka)
+- [Kusząca propozycja](/solucja/rozdzial-iv/#kuszaca-propozycja)
+- [Bart sprawia problemy](/solucja/rozdzial-iv/#bart-sprawia-problemy)
+- [Test odwagi](/solucja/rozdzial-iv/#test-odwagi)
+- [Topór bandyty](/solucja/rozdzial-iv/#topor-bandyty)
+- [Krwawe Puchary](/solucja/rozdzial-iv/#krwawe-puchary)
+
+Po wykonaniu zadań dla przemytników dostajemy od Nagura zlecenie [Okradnięcie Lorda Andre](/solucja/rozdzial-v/#okradniecie-lorda-andre). W V rozdziale, gdy uzyskamy dostęp do [Aszdodu](/solucja/rozdzial-v/#aszdodvarant), Nagur przekaże nam, że w kryjówce oczekuje nas [szef przemytników](/solucja/rozdzial-iv/#gildia-zlodziei). To Booze, któremu wcześniej daliśmy piwo w kanałach.
+
+**Jeśli współpracujemy ze strażą**, po walce w kryjówce zabieramy z ciała Booze’a klucze do kufra i jego pokoju. Dom znajduje się w przejściu do części miasta, w której mieszkają Lutero i Salandril. Na piętrze szukamy przycisku z boku szafki. Otwieramy nim przejście na poddasze. W skrzyni znajdujemy notatkę, z której dowiadujemy się, że paserem jest Gerbrandt. W tym domu możemy również przeczytać notatkę rozpoczynającą zadanie [Zamknięty pokój](/solucja/rozdzial-v/#zamkniety-pokoj).
+
+O naszych ustaleniach mówimy Wambowi. Odsyła nas do Lorda Andre, który pozwala nam aresztować Gerbrandta. Po aresztowaniu wracamy do Andre po nagrodę.
 
 #### Pomiędzy złodziejami {#pomiedzy-zlodziejami}
 
@@ -233,13 +259,18 @@ Nagur zleca nam przyniesienie mu cennej szkatułki Lutero. Należy go okraść i
 
 #### Piwnica koszar {#piwnica-koszar}
 
-W trakcie nauki o włamywaniu, Mike mówi nam o mysiej albo szczurzej norze, przez którą można się dostać do piwnicy koszar. Dziura znajduje się za krzakami przy schodach prowadzących do koszar od strony morza. W piwnicy znajdziemy kuferek, który wymaga specjalnego wytrychu, 250 zręczności i 5 poziomu otwierania. Po wytworzeniu wytrychu i opróżnieniu skrzyni, quest zostaje zaliczony.
+Podczas nauki włamywania się do budynków Mike wspomina o norze, przez którą dostaniemy się do piwnicy koszar. Szukamy jej za krzakami przy schodach prowadzących do koszar od strony morza. Do otwarcia kuferka potrzebujemy specjalnego wytrychu, 250 punktów zręczności i 5. poziomu otwierania zamków. Wytwarzamy wytrych, otwieramy kuferek i zabieramy **„Stalową kuszę wojenną”**, co kończy zadanie.
 
 #### Skarbiec miasta Khorinis {#skarbiec-miasta-khorinis}
 
-Po nauczeniu się otwierania zamków na 5. poziomie otrzymamy zadanie polegające na okradzeniu skarbca Khorinis. Udajemy się do skarbca, którego strzeże Gekard. Sprawdzamy zamek, okradamy strażnika z klucza do skrzyni i rzucamy na niego zaklęcie strachu. Następnie opróżniamy skrzynię i czekamy jeden dzień. Następnego dnia zaklęcie snu zaczyna działać na strażnika. Przed włamaniem wykonujemy wytrych do skarbca na stole warsztatowym. Idziemy do skarbca, usypiamy Gekarda i okradamy Khorinis. Potem czekamy kolejny dzień i rozmawiamy z Wambo, który niczego nie podejrzewa. Zadanie ukończone.
+U Trumana uczymy się otwierania specjalnych zamków za 5 punktów nauki. W ten sposób osiągamy 5. poziom otwierania zamków i rozpoczynamy zadanie. Idziemy na miejsce i sprawdzamy zamek. Skarbca strzeże Gekard.
 
-Dalszy etap, [Specjalna ryba](/solucja/rozdzial-iv/#specjalna-ryba), jest dostępny u Nagura od IV rozdziału po spełnieniu warunków poprzednich rozmów.
+1. Klucz do skrzyni możemy ukraść Gekardowi **od V rozdziału**. Potrzebujemy umiejętności kradzieży kieszonkowej, przeszkolenia u Mike’a w zakresie włamań i **250 punktów zręczności**.
+2. Po kradzieży klucza możemy odpędzić strażnika zaklęciem strachu. Ze skrzyni koniecznie zabieramy **środek pobudzający**. Dopiero następnego dnia będziemy mogli uśpić Gekarda.
+3. Na stole warsztatowym wykonujemy wytrych do skarbca. Wracamy, usypiamy strażnika i opróżniamy skarbiec.
+4. Czekamy jeszcze jeden dzień i rozmawiamy z Wambem. Strażnik niczego nie podejrzewa.
+
+Zadanie [Specjalna ryba](/solucja/rozdzial-iv/#specjalna-ryba) możemy otrzymać u Nagura już w IV rozdziale po wcześniejszych rozmowach z nim.
 
 #### Włamanie do Herolda {#wlamanie-do-herolda}
 
@@ -253,25 +284,25 @@ Zadanie aktywuje się automatycznie po przeczytaniu mapy z domu Herolda, a końc
 
 #### Specjalna ryba {#specjalna-ryba}
 
-Nagur opowiada nam o specjalnych rybach, w których złodzieje przenoszą informacje.Idziemy się przespać, następnie gadamy z Nagurem, po czym idziemy do Halvora, który daje nam ryby.
+Nagur opowiada nam o rybach, w których złodzieje przenoszą wiadomości. Idziemy spać, ponownie rozmawiamy z Nagurem i odbieramy od Halvora dwie ryby.
 
-1. WSPÓŁPRACA ZE STRAŻĄ Otwieramy ryby i idziemy z rybami do Wambo, aby dowiedzieć się, jak je zszyć. Następnie idziemy do Nagura, który mówi nam o Wainie.
+- **Współpraca ze strażą.** Spotykamy się z Wambem w jaskini ze starym teleportem pod miastem między 19.50 a 22.00. Wybieramy „Znowu mam nowe informacje”. Jeśli obie ryby są jeszcze zaszyte, możemy zostawić je w spokoju i zanieść Nagurowi. Jeśli już je otworzyliśmy, zabieramy ze sobą **list i mapę**. Wybieramy „To jest list i mapa”. Wambo sam zaszywa wiadomości i oddaje nam obie ryby. Zanosimy je Nagurowi.
+- **Współpraca ze złodziejami.** Obie zaszyte ryby zanosimy prosto do Nagura.
 
-2. DROGA ZŁODZIEI Idziemy z rybami do Nagura, który mówi nam, że wiadomość jest od Waine'a, szefa przemytników.
+Od Nagura dowiadujemy się, że wiadomość przysłał Wain.
 
 #### Jaskinia przemytników {#jaskinia-przemytnikow}
 
-Zadania są powiązane z [Gildia złodziei](/solucja/rozdzial-iv/#gildia-zlodziei)
+Ten wątek jest częścią zadań [gildii złodziei](/solucja/rozdzial-iv/#gildia-zlodziei).
 
-Po zadaniu [Specjalne ryby](/solucja/rozdzial-iv/#specjalna-ryba) Nagur daje nam mapę i klucz do jaskini przemytników, która znajduje się na nowych terenach w górach naprzeciw kapliczki Innosa przy farmie Lobarta. Musimy ubrać zbroje, która nie jest pancerzem żołnierza, ani pancerzem bandytów.
+Po zadaniu [Specjalna ryba](/solucja/rozdzial-iv/#specjalna-ryba) Nagur daje nam mapę i klucz do jaskini przemytników. Znajdziemy ją na nowych terenach, w górach naprzeciwko kapliczki Innosa przy farmie Lobarta. Przed wejściem zakładamy strój inny niż pancerz żołnierza lub bandyty.
 
-Po wejściu do jaskini rozmawiamy z Waine'em, który zleca nam pomóc innym przemytnikom.
+W jaskini rozmawiamy z Wainem, który prosi nas o pomoc dla innych przemytników.
 
-a) Robimy zadania wymienione poniżej
+- Wykonujemy zlecenia opisane poniżej.
+- Możemy też powiedzieć Wainowi, że zrobiliśmy już wszystko. Wtedy zażąda od nas zapłaty w zamian za przymknięcie oka na nasze lenistwo.
 
-b) Mówimy Waine'owi, że zrobiliśmy wszystko, a ten każe nam zapłacić i przymyka oko na nasze lenistwo.
-
-Otrzymujemy zadanie [Krwawe Puchary](/solucja/rozdzial-iv/#krwawe-puchary), a kiedy je zrobimy, Waine odsyła nas do Nagura, gdzie zadanie się kończy.
+Otrzymujemy zadanie [Krwawe Puchary](/solucja/rozdzial-iv/#krwawe-puchary). Po jego wykonaniu Wain odsyła nas do Nagura, u którego kończymy zadanie.
 
 #### Kusząca propozycja {#kuszaca-propozycja}
 
@@ -315,9 +346,9 @@ Po wszystkim wracamy do Riversa.
 
 #### Krwawe Puchary {#krwawe-puchary}
 
-Po zdobyciu zaufania przemytników Waine Zleca nam przyniesienie 6 krwawych pucharów umiejscowionych w górnym mieście Khorinis.
+Po zdobyciu zaufania przemytników dostajemy od Waina zlecenie kradzieży 6 krwawych pucharów.
 
-Znajdują się one kolejno w Domu Sędziego, Domu Lariusa, Domu Fernando, Domu Valentino, Domu Boltara (Handlarz ubraniami obok Salandrila) oraz u Lehmara. Puchary odnosimy Waine'owi i możemy odebrać nagrodę.
+Jeden puchar znajdujemy u Lehmara w dzielnicy portowej. Pozostałych pięciu szukamy w Górnym Mieście, w domach sędziego, Lariusa, Fernanda, Valentina i Boltara (handlarza ubraniami obok Salandrila). Odnosimy puchary Wainowi i odbieramy nagrodę.
 
 #### Gra w kości w Khorinis {#gra-w-kosci-w-khorinis}
 
@@ -351,7 +382,9 @@ Po skończonej robocie wracamy do Pyrokara i odbieramy nagrodę.
 
 W starszych opisach: „Siedem roślin”.
 
-Neoras prosi nas o przyniesienie 7 ognistych pokrzyw, które już zapewne mamy. Oddajemy mu je i odbieramy nagrodę.
+Najpierw pytamy Ulthara o nauczycieli magii. Po rozpoczęciu zadania [Sługi Beliara](/solucja/rozdzial-iv/#slugi-beliara) prosimy Pyrokara o naukę pradawnej magii. Wybieramy odpowiedź „Potrzebuję pradawnej magii do walki z kościanymi wojownikami”. Jeśli nie mamy zakazu nauki, uzyskujemy zgodę Pyrokara.
+
+Pytamy Neorasa „Możesz mnie nauczyć magii?”. Prosi nas o **7 ognistych pokrzyw**. Przynosimy mu je i odbieramy nagrodę.
 
 ## Wybrzeże Varantu {#wybrzeze-varantu}
 
@@ -373,9 +406,7 @@ Zabijamy szakale w pobliżu ruin i wracamy do Jake'a z raportem. Rozmowa i odbi�
 
 #### Nieznośne gorąco {#nieznosne-goraco}
 
-Po wejściu na pustynię dostajemy wpis, który sugeruje nam zdobyć pancerz chroniący przed gorącem. Jeden z takich pancerzy sprzedaje Abbas w Ugarze.
-
-Pancerz koczowników sprzeda nam Said w jego obozie. Po zdobyciu pancerza asasyna i koczownika quest się kończy.
+Po wejściu na pustynię dowiadujemy się, że przyda nam się strój chroniący przed gorącem. Wystarczy **jeden zakup**. Możemy kupić szatę adepta od Abbasa w Ugarze za 650 sztuk złota albo lekki pancerz koczowników od Saida w jego obozie za 1500 sztuk złota. W obu przypadkach kończymy zadanie.
 
 #### Świątynia Aszdodu {#swiatynia-aszdodu}
 
@@ -383,7 +414,7 @@ Baldwin zleca nam dostanie się do świątyni Aszdodu. To główne zadanie wywia
 
 #### Dostęp do Aszdod {#dostep-do-aszdod}
 
-Strażnik drzwi do doliny Aszdodu nie chce nas przepuścić bez przepustki, więc musimy ukończyć zadanie [Audiencja u Tartarona](/solucja/rozdzial-iv/#audiencja-u-tartarona) i otrzymać od niego pozwolenie.
+Strażnik nie wpuści nas do doliny Aszdodu bez przepustki. Po wykonaniu zadania [Audiencja u Tartarona](/solucja/rozdzial-iv/#audiencja-u-tartarona) rozprawiamy się ze [Skelronem](/solucja/rozdzial-iv/#skelron) i zabieramy z jego ciała **„Almanach opętanych Skelrona”**. Z księgą wracamy do Tartarona, zdajemy raport i prosimy o przepustkę. Pokazujemy ją strażnikowi.
 
 #### Orkowie w Varancie {#orkowie-w-varancie}
 
@@ -391,9 +422,11 @@ Zadanie informacyjne; Nie należy atakować orków, dopóki oni nie zaczną atak
 
 #### Przyjaciel koczowników {#przyjaciel-koczownikow}
 
-Zadanie informacyjne; Powinniśmy głównie trzymać stronę koczowników, ale nie powinniśmy bezpodstawnie atakować miast asasynów lub działać całkowicie przeciwko nim.
+Trzymamy stronę koczowników. Dopóki mamy sprawy do załatwienia u asasynów, unikamy atakowania ich miast.
 
-Jeśli chcesz, aby Said pomógł Ci odbić Aszdod, musisz zrobić zadanie "Głos odwagi" i wypowiedzieć wojnę asasynom
+Żeby Said pomógł nam zdobyć Aszdod, rozmawiamy z nim o warunku Tamary i zdobywamy jego zaufanie w zadaniu [Koczownicy](/solucja/rozdzial-iv/#koczownicy). Musimy zachować dobrą opinię wśród koczowników i uzyskać możliwość rozmowy z Merkuriusem, na przykład po rozmowie z Almansorem o grobowcu Baal Handshara.
+
+Pytamy Saida „Teraz pomożesz mi przejąć Aszdod?” i przyjmujemy jego warunek. **Wybierając „Pomóż mi przejąć Aszdod!”, wypowiadamy wojnę asasynom.**
 
 #### Droga asasyna {#droga-asasyna}
 
@@ -431,9 +464,11 @@ Lars prosi nas o przyniesienie mu jego łuku i topora. Topór posiada rozbójnik
 
 Po wejściu do jaskini niedaleko mostu, nad oazą ze źródłem wody, otrzymujemy wpis w dzienniku, a gra nas wycofuje. Podczas robienia zadania [Nemrosh](/solucja/rozdzial-v/#nemrosh) odnajdziemy kamień ogniskujący, którym będziemy mogli uruchomić tamtejszy teleport i kontynuować zadanie "Boski artefakt"
 
-#### Notatka Krzywobrodego {#notatka-krzywobrodego}
+#### Wskazówka Kuternogi {#notatka-krzywobrodego}
 
-Po spotkaniu Pajka w świątyni niedaleko miejsca, gdzie siedzi Ernst, możemy pomóc mu w poszukiwaniach lub go zabić. Niezależnie od wyboru, dzięki mapie znajdujemy skarb, a zadanie się kończy.
+W trakcie poszukiwań [złota piratów](/solucja/rozdzial-ii/#zloto-piratow) czytamy list Rudobrodego. W świątyni niedaleko Ernsta spotykamy Pajka. Mówimy mu, że przysyła nas Rudobrody, i wspominamy o tym, że kapitan Mendoza uważa go za świetnego tropiciela. Kiedy Pajk nam uwierzy, proponujemy „Mogę przyjrzeć się tej jaskini”.
+
+W jaskini pełnej nieumarłych odnajdujemy i czytamy wskazówkę Kuternogi. Wracamy do Pajka i wybieramy „Byłem w jaskini”. Możemy skłamać, że niczego nie znaleźliśmy, lub przyznać się do znalezienia wskazówki i odmówić jej oddania. Druga odpowiedź grozi walką. **Obie odpowiedzi kończą zadanie**, więc nie zabijamy Pajka przed rozmową. Z pomocą mapy możemy dalej szukać skarbu.
 
 #### Skarb w ruinach klasztoru {#skarb-w-ruinach-klasztoru}
 
@@ -481,7 +516,18 @@ W starszych opisach: „Skarb Saladyna”.
 
 #### Przejście na pustynię {#przejscie-na-pustynie}
 
-Od strażnika przejścia na pustynię dowiadujemy się, że potrzebujemy zgody od Abdula. Zgodzi się on nas przepuścić, jeśli zrobimy zadania dla mieszkańców wioski. Po otworzeniu krat, zadanie się kończy
+Od strażnika dowiadujemy się, że na przejście przez bramę potrzebujemy zgody Abdula. Rozmawiamy z Abdulem o [potworze](/solucja/rozdzial-iv/#potwor) i zdobywamy **co najmniej 7 punktów reputacji w Patarze**. Za każde z poniższych zadań możemy dostać po 1 punkcie.
+
+- [Cenne perły](/solucja/rozdzial-iv/#cenne-perly)
+- [Bagienne ziele dla Gor Assura](/solucja/rozdzial-iv/#bagienne-ziele-dla-gor-assura)
+- [Żarłoczne krokodyle](/solucja/rozdzial-iv/#zarloczne-krokodyle)
+- [Mięso żółwia](/solucja/rozdzial-iv/#mieso-zolwia)
+- [Biedacy](/solucja/rozdzial-iv/#biedacy)
+- [Potwór](/solucja/rozdzial-iv/#potwor)
+- [Bezczelni korsarze](/solucja/rozdzial-iv/#bezczelni-korsarze)
+- [Żona rybaka](/solucja/rozdzial-iv/#zona-rybaka)
+
+Po otrzymaniu zgody Abdula wracamy do strażnika. Gdy krata się otworzy, kończymy zadanie.
 
 #### Żona rybaka {#zona-rybaka}
 
@@ -517,11 +563,11 @@ Asmund prosi nas o dostarczenie mu 30 mięs żółwia. Pojawiły się one na pot
 
 #### Mięso dla Drompeka {#mieso-dla-drompeka}
 
-Po otrzymaniu pozwolenia na wejście na pustynię Abdul prosi nas o pomoc dla Drompeka. Udajemy się do orka, przynosimy mu 10 surowego mięsa i na tym quest się kończy.
+Po otrzymaniu pozwolenia na wejście na pustynię Abdul prosi nas o pomoc dla Drompeka. Przynosimy orkowi **10 sztuk surowego mięsa lwa**. Drompek płaci nam 200 sztuk złota. Zwykłe surowe mięso przyda nam się w innym zadaniu u Jusufa.
 
 #### Starosta wioski {#starosta-wioski}
 
-Po otrzymaniu pozwolenia na wejście na pustynię Abdul prosi nas o szpiegowanie Arama. O 2030 wychodzi on ze swojego domu i zmierza do przybrzeżnej jaskini, a konkretnie do zamkniętych drzwi, za którymi znajduje się kapliczka Adanosa. Możemy go wydać(co spowoduje walkę) lub zachować to w tajemnicy. Niezależnie od wyboru wracamy do Abdula i odbieramy nagrodę.
+Po otrzymaniu pozwolenia na wejście na pustynię Abdul prosi nas o śledzenie Arama. O 20.30 Aram wychodzi z domu i zmierza do przybrzeżnej jaskini. Zatrzymuje się przed zamkniętymi drzwiami, za którymi znajduje się kapliczka Adanosa. Możemy go wydać, co doprowadzi do walki, lub zachować jego sekret. W obu przypadkach wracamy do Abdula po nagrodę.
 
 #### Caine {#caine}
 
@@ -557,7 +603,17 @@ Gemnok prosi nas o pozbycie się pełzaczy z ruin. Po zabiciu wszystkich otrzymu
 
 #### Audiencja u Tartarona {#audiencja-u-tartarona}
 
-Zadanie rozpoczynamy rozmową z Hektorem przed siedzibą Tartarona. Aby uzyskać audiencję, pracujemy na swoją reputację w Ugarze, wykonując zadania takie jak [Łowcy głów w Ugarze](/solucja/rozdzial-iv/#lowcy-glow-w-ugarze), [Mąka dla Ugaru](/solucja/rozdzial-iv/#maka-dla-ugaru), [Zbiór pomidorów](/solucja/rozdzial-iv/#zbior-pomidorow), [Nadzorca](/solucja/rozdzial-iv/#nadzorca), [Nielegalny handel](/solucja/rozdzial-iv/#nielegalny-handel) i [Łowcy lwów](/solucja/rozdzial-iv/#lowcy-lwow). Następnie pytamy Torresa, czy nasza reputacja jest już wystarczająca, i rozmawiamy z Tamarą przed spotkaniem z Tartaronem.
+Rozmawiamy z Hektorem przed siedzibą Tartarona. Żeby uzyskać audiencję, musimy zdobyć **co najmniej 5 punktów reputacji w Ugarze**. Torres przyznaje po 1 punkcie za następujące zadania.
+
+- [Łowcy głów w Ugarze](/solucja/rozdzial-iv/#lowcy-glow-w-ugarze)
+- [Mąka dla Ugaru](/solucja/rozdzial-iv/#maka-dla-ugaru)
+- [Zbiór pomidorów](/solucja/rozdzial-iv/#zbior-pomidorow)
+- [Nadzorca](/solucja/rozdzial-iv/#nadzorca)
+- [Nielegalny handel](/solucja/rozdzial-iv/#nielegalny-handel)
+- [Łowcy lwów](/solucja/rozdzial-iv/#lowcy-lwow)
+- [Zbiegli niewolnicy](/solucja/rozdzial-iv/#zbiegli-niewolnicy)
+
+Pytamy Torresa, czy nasza reputacja jest już wystarczająca. Przed spotkaniem z Tartaronem rozmawiamy jeszcze z Tamarą. Warto przy tym pamiętać, że wykonanie zlecenia „Zbiegli niewolnicy” obniża naszą reputację u [koczowników](/solucja/rozdzial-iv/#koczownicy) o 1 punkt.
 
 #### Zwiadowca w Varancie {#zwiadowca-w-varancie}
 
@@ -612,7 +668,11 @@ Torres jest zaniepokojony handlem bronią w Ugarze. Wysyła nas do Branco, któr
 
 #### Łowca skarbów {#lowca-skarbow}
 
-W ramach misji "Nielegalny handel" udajemy się z Branco do jaskini Humphreya. Po pokonaniu cieniostworów, musimy przespać się do 8 i wyruszamy z nimi do świątyni. Stamtąd wracamy do kamiennych filarów które minęliśmy i klikamy jeden z przycisków na nim, a następnie wskakujemy do "studzienki" i zmierzamy w głąb świątyni. W większości pomieszczeń otwiera je przycisk obok krat, poza ostatnim, jako że wtedy zginiemy. Wchodzimy do głównego pomieszczenia, zabijamy nieumarłych i wpuszczamy Humphreya. Następnie wracamy do podziemi i otwieramy kluczem wszystkie kraty i zbieramy sakiewki. Następnie wracamy do Humphreya zabijamy go i jego wspólnika i wracamy do Branco. Należy oddać mu co najmniej 500 sztuk złota, co kończy questa.
+W trakcie zadania [Nielegalny handel](/solucja/rozdzial-iv/#nielegalny-handel) razem z Branco idziemy do jaskini Humphreya. Po pokonaniu cieniostworów śpimy do 8.00 i wyruszamy z oboma towarzyszami do świątyni. Wracamy do kamiennych filarów, które minęliśmy po drodze. Naciskamy przycisk na jednym z nich, wskakujemy do studzienki i ruszamy w głąb świątyni.
+
+Kolejne kraty otwieramy przyciskami obok nich. **Omijamy ostatni przycisk**, bo uruchamia śmiertelną pułapkę. W głównej sali zabijamy nieumarłych i wpuszczamy Humphreya. Wracamy do podziemi, kluczem otwieramy pozostałe kraty i zbieramy sakiewki. Następnie rozprawiamy się z Humphreyem i jego wspólnikiem.
+
+Żeby Branco zgodził się porozmawiać o podziale skarbu, musimy mieć w ekwipunku **co najmniej 1000 sztuk złota**. Do zakończenia zadania wystarczy oddać mu 500.
 
 #### Niebezpieczne cieniostwory {#niebezpieczne-cieniostwory}
 
@@ -650,7 +710,7 @@ Sindbad każe nam przynieść bagienne ziele i grobowy mech. Możemy go znaleź�
 
 #### Skelron {#skelron}
 
-Tartaron wysyła nas do kryjówki Skelrona. Używamy runy teleportacyjnej, otwieramy drzwi, rozmawiamy z nieumarłym lordem i go zabijamy. Po wszystkim wracamy do Tartarona.
+Tartaron wysyła nas do kryjówki Skelrona. Używamy runy teleportacyjnej, otwieramy drzwi, rozmawiamy z nieumarłym lordem i zabijamy go. Z jego ciała zabieramy **„Almanach opętanych Skelrona”**. Bez księgi nie zdamy raportu Tartaronowi. Po rozmowie prosimy go o [przepustkę do Aszdodu](/solucja/rozdzial-iv/#dostep-do-aszdod).
 
 #### Księga Czarnego Maga {#ksiega-czarnego-maga}
 
@@ -718,7 +778,7 @@ Jeśli okradniemy Mansura z listu, zacznie on być wobec nas agresywny, jeśli b
 
 #### Pełzacze w kopalni {#pelzacze-w-kopalni}
 
-Po zdobyciu zaufania Tartarona, Gasparino prosi nas o pozbycie się pełzaczy z jego kopalni. Otrzymujemy klucz, idziemy zabić 14 pełzaczy, a przy okazji wykopujemy wszystkie rudy w kopalni. Następnie wracamy do Gasparino i odbieramy nagrodę.
+Gdy zdobędziemy zaufanie Tartarona, Gasparino wręczy nam klucz do tylnej części kopalni w Ugarze. Zabijamy tam **wszystkie 15 pełzaczy**. Przy okazji możemy wydobyć rudę. Po powrocie Gasparino daje nam 300 sztuk złota i „Eliksir życia”.
 
 #### Katakumby Ugaru {#katakumby-ugaru}
 
@@ -758,7 +818,13 @@ Strażnik twierdzy nie będzie chciał nas wpuścić, więc musimy udać się do
 
 #### Audiencja u Belazara {#audiencja-u-belazara}
 
-Hassan nie wpuści nas do Belazara, dopóki nie zdobędziemy zaufania mieszkańców Amarny. Musimy wykonać zadania takie jak [Pierścień Rokko](/solucja/rozdzial-iv/#pierscien-rokko)[o](/solucja/rozdzial-iv/#pierscien-rokko), [Ziarno dla Sancheza](/solucja/rozdzial-iv/#ziarno-dla-sancheza), [Łowcy głów w Amarnie](/solucja/rozdzial-iv/#lowcy-glow-w-amarnie), [Ruda Bajara](/solucja/rozdzial-iv/#ruda-bajara), [Zaklęcie przemiany](/solucja/rozdzial-iv/#zaklecie-przemiany), [Amulet Hassana](/solucja/rozdzial-iv/#amulet-hassana) oraz [Wiadomość dla Malika](/solucja/rozdzial-iv/#wiadomosc-dla-malika). Po zdobyciu odpowiedniego uznania, otrzymamy klucz do wieży Belazara.
+Żeby Hassan wpuścił nas do Belazara, potrzebujemy **co najmniej 5 punktów reputacji w Amarnie**.
+
+- Po **2 punkty** dostajemy za zadania [Ruda Bajara](/solucja/rozdzial-iv/#ruda-bajara) i [Wiadomość dla Malika](/solucja/rozdzial-iv/#wiadomosc-dla-malika). Do drugiego zlecenia prowadzi [Amulet Hassana](/solucja/rozdzial-iv/#amulet-hassana), za który nie dostajemy osobnego punktu.
+- Po **1 punkcie** możemy otrzymać za zadania [Pierścień Rokko](/solucja/rozdzial-iv/#pierscien-rokko), [Ziarno dla Sancheza](/solucja/rozdzial-iv/#ziarno-dla-sancheza), [Łowcy głów w Amarnie](/solucja/rozdzial-iv/#lowcy-glow-w-amarnie) i [Zaklęcie przemiany](/solucja/rozdzial-iv/#zaklecie-przemiany).
+- Jeśli Hulam żyje, za powodzenie zadania [Handel niewolnikami](/solucja/rozdzial-iv/#handel-niewolnikami) zyskujemy 1 punkt, a za porażkę tracimy 1 punkt.
+
+Gdy zdobędziemy wystarczające uznanie, wracamy do Hassana po klucz do wieży Belazara.
 
 #### Łowcy głów w Amarnie {#lowcy-glow-w-amarnie}
 
@@ -848,9 +914,9 @@ Dowiadujemy się od Zoraba, że został on okradziony przez Hulama i Sadika. J
 
 Zadanie rozpoczynamy, wypytując Zoraba o niego samego i jego dom. Dowiadujemy się, że przechowuje zapasy żywności dla garnizonu na przełęczy. Dziennik zaleca odłożyć kradzież do czasu wizyty w świątyni Aszdodu, ponieważ Zorab może się nam jeszcze przydać. Do domu dostajemy się również podczas zadania [Towary z Ishtar](/solucja/rozdzial-iv/#towary-z-ishtar).
 
-Zabranie oznaczonych zapasów Zoraba zamyka ten wątek wpisem o zdobytym łupie. Dopiero gdy Zorab wykryje kradzież, rozpoczyna się osobne zadanie [Kradzież u Zoraba](/solucja/rozdzial-iv/#kradziez-u-zoraba).
+Zabranie oznaczonych zapasów Zoraba zamyka ten wątek wpisem o zdobytym łupie. Dopiero gdy Zorab wykryje kradzież, rozpoczyna się osobne zadanie [Kradzież przy Zorabie](/solucja/rozdzial-iv/#kradziez-u-zoraba).
 
-#### Kradzież u Zoraba {#kradziez-u-zoraba}
+#### Kradzież przy Zorabie {#kradziez-u-zoraba}
 
 To osobne zadanie, które rozpoczyna się po wykryciu kradzieży przez Zoraba, a nie przy pierwszej rozmowie o [jego domu](/solucja/rozdzial-iv/#dom-zoraba). Zorab staje się wrogi i może atakować nas przy kolejnych rozmowach, jeśli nadal mamy jego towary.
 
@@ -862,7 +928,9 @@ Bezimienny prosi nas o dowiedzenie się, czy boski artefakt nadal znajduje się 
 
 #### Bractwo Śniącego {#bractwo-sniacego}
 
-Lester prosi nas o odnalezienie wszystkich członków bractwa (Gor Na Ran, Gor Assur, Gor Timon, Caine) i powiadomienie go o ich śmierci, która jest nieunikniona w wyniku odbijania Varantu.
+Przyjmujemy zlecenie od Lestera, zanim asasyni staną się wobec nas wrodzy. Wypytujemy [Caine’a](/solucja/rozdzial-iv/#caine) o Xardasa i zdajemy relację Lesterowi.
+
+Następnie zbieramy dla Lestera informacje o czterech członkach bractwa. Są to **Gor Na Ran, Gor Assur, Gor Timor i Gor Na Sahr**. W każdym przypadku możemy przekazać wiadomość o planach danej osoby albo o jej śmierci. Po zdaniu czterech raportów odbieramy 200 sztuk złota. O śmierci Caine’a możemy powiedzieć Lesterowi osobno. Nagrodę dostaniemy także wtedy, gdy Caine żyje.
 
 #### Mapa dla Diego {#mapa-dla-diego}
 
@@ -908,7 +976,15 @@ Drugi posążek posiadają gobliny, znajdujące się w jaskini na zachodzie. Po 
 
 #### Koczownicy {#koczownicy}
 
-Aby zdobyć zaufanie Tamary, musimy zdobyć zaufanie Saida i reszty koczowników. Znajduje się on w swoim obozie niedaleko Amarny. Robimy wszystkie zadania w obozie takie jak [Paczka broni](/solucja/rozdzial-iv/#paczka-broni), [Polowanie na gryfy](/solucja/rozdzial-iv/#polowanie-na-gryfy), [Polowanie na pantery](/solucja/rozdzial-iv/#polowanie-na-pantery), [Ręka i serce Selimy](/solucja/rozdzial-iv/#reka-i-serce-selimy), [Topielce przy świętym źródle](/solucja/rozdzial-iv/#topielce-przy-swietym-zrodle), [Skóry zębaczy dla Bachrama](/solucja/rozdzial-iv/#skory-zebaczy-dla-bachrama), [Pustynni rabusie Alego](/solucja/rozdzial-iv/#pustynni-rabusie-alego)
+Żeby zdobyć [zaufanie Tamary](/solucja/rozdzial-iv/#zaufanie), udajemy się do obozu Saida niedaleko Amarny i mówimy mu o jej warunku. Potrzebujemy **co najmniej 6 punktów reputacji** i nie możemy mieć złej opinii u koczowników.
+
+- Za zadanie [Pustynni rabusie Alego](/solucja/rozdzial-iv/#pustynni-rabusie-alego) dostajemy **2 punkty**.
+- Po **1 punkcie** otrzymujemy za zadania [Polowanie na gryfy](/solucja/rozdzial-iv/#polowanie-na-gryfy), [Polowanie na pantery](/solucja/rozdzial-iv/#polowanie-na-pantery), [Ręka i serce Selimy](/solucja/rozdzial-iv/#reka-i-serce-selimy) i [Skóry zębaczy dla Bachrama](/solucja/rozdzial-iv/#skory-zebaczy-dla-bachrama).
+- Jeśli Tamara żyje, po 1 punkcie możemy dostać za rozmowę z nią o zaufaniu oraz za zadanie [Paczka broni](/solucja/rozdzial-iv/#paczka-broni).
+- Za każde z zadań [Zbiegli niewolnicy](/solucja/rozdzial-iv/#zbiegli-niewolnicy) i [Handel niewolnikami](/solucja/rozdzial-iv/#handel-niewolnikami) tracimy 1 punkt w razie sukcesu, a zyskujemy 1 punkt w razie porażki.
+- [Topielce przy świętym źródle](/solucja/rozdzial-iv/#topielce-przy-swietym-zrodle) nie wpływają na naszą reputację.
+
+Na koniec wracamy do Saida i pytamy „Teraz mi ufasz?”.
 
 #### Paczka broni {#paczka-broni}
 
@@ -944,30 +1020,37 @@ Zadanie informacyjne zawierające istotne informacje dla wątku głównego; Zacz
 
 #### Boski artefakt {#boski-artefakt}
 
-Merkurius prosi nas o zatrzymanie orkowych wykopalisk w ruinach Tadmoru. Zadanie możemy otrzymać już podczas rozmowy z Merkuriusem o wykopaliskach orków. Zdobycie kamienia ogniskującego z dna kanionu w ramach zadania „Nemrosh” i uruchomienie teleportu to dalsze etapy. Jeśli pominęliśmy wcześniejszą rozmowę, wejście przez teleport również może rozpocząć ten wątek. Po dostaniu się do świątyni za pomocą teleportu w jaskini, przechodzimy przez labirynt, przebijając się przez hordy nieumarłych, po czym czytamy pulpity i tabliczkę ze skrzyni. Pokazujemy ją Bezimiennemu, Merkuriusowi, a na koniec oddajemy Hakoonowi.
+W zadaniu [Nemrosh](/solucja/rozdzial-v/#nemrosh) Shak Arosh zleca nam zejście do kanionu. **Zanim użyjemy teleportu**, wypytujemy Merkuriusa o wykopaliska orków, bóstwo pradawnego ludu i wejście do świątyni. Merkurius prosi nas o powstrzymanie wykopalisk w ruinach Tadmoru. Samo wejście przez teleport może dać nam wpis w dzienniku, ale później możemy mieć problem z zakończeniem zadania.
+
+Zdobywamy kamień ogniskujący z dna kanionu i uruchamiamy teleport w jaskini. W świątyni przechodzimy przez labirynt, walcząc z nieumarłymi. Czytamy zapiski na pulpitach i [kamienną tabliczkę](/solucja/rozdzial-iv/#stare-kamienne-tablice) ze skrzyni. Pokazujemy ją Bezimiennemu i Merkuriusowi, a na koniec oddajemy Hakoonowi.
 
 #### Pradawne kamienne tabliczki {#stare-kamienne-tablice}
 
 W starszych opisach: „Stare kamienne tablice”.
 
-Merkurius zgadza się nauczyć nas języka starożytnych, ponieważ potrzebujemy tej wiedzy do dowiedzenia się gdzie jest artefakt z Tadmoru. Aby nas uczył, musimy:\
-\-Wejść do 5 rozdziału i nauczyć się języka czarnych magów\
-\-Pchnąć wątek zadania “Boski artefakt”, aż do wejścia do świątyni Tadmoru\
-\-Pchnąć wątek zadania “Widzący”, aż do wejścia do świątyni Tadmoru
+Żeby odczytać tabliczkę ze świątyni Tadmoru, uczymy się u Merkuriusa języka pradawnego ludu. Naukę możemy rozpocząć jeszcze przed wejściem do świątyni.
+
+1. Gdy Shak Arosh zleci nam zejście do kanionu, wypytujemy Merkuriusa o wykopaliska orków, bóstwo pradawnego ludu i sposób wejścia do świątyni w zadaniu [Boski artefakt](/solucja/rozdzial-iv/#boski-artefakt).
+2. Rozmawiamy z Almansorem o [grobowcu](/solucja/rozdzial-v/#grobowiec) Baal Handshara albo zdobywamy Aszdod.
+3. Pytamy Merkuriusa „Możesz mnie nauczyć innych języków?”. Wybieramy „Naucz mnie pradawnego języka”. Najpierw poznajemy język wieśniaków, a potem **język wojowników**.
+4. W świątyni Tadmoru czytamy „Starą kamienną tabliczkę” z wiadomością od Akashy. To wystarczy do zakończenia zadania.
 
 #### Teleporty Varantu {#teleporty-varantu}
 
-Merkurius zleca nam zebranie teleportów w Varancie. Musimy mu przynieść:
+Merkurius prosi nas o zebranie run teleportacyjnych. Musimy mieć **wszystkie 10 run jednocześnie w ekwipunku**. Po ich zebraniu pytamy Merkuriusa „Czy mam już wszystkie runy?”. Runy zachowujemy.
 
-Wybrzeże Varantu - Niedaleko Prampeka przy drogowskazie\
-Przełęcz do Ishtar - W skrzyni w wieży przy bramie na przełęcz\
-Ugar - Do kupienia u Iskry w Ugarze\
-Amarna - Do kupienia u Karima w Amarnie\
-Wieża Wojowników Beliara - W skrzyni na parterze wieży\
-Obóz Saida - Dostajemy od MerkuriusaRuiny Tadmoru - W ruinach niedaleko Gemnoka
-Dolina Aszdodu - W wieży naprzeciwko przejścia do Aszdodu\
-Obóz Nemrosha - W namiocie NemroshaŚwiątynia Aszdodu - Do kupienia u Alfonso\
-Po zebraniu owych teleportów wracamy do Merkuriusa i zadanie się kończy.
+| Dokąd prowadzi runa | Gdzie ją znajdujemy |
+| --- | --- |
+| Do Patary | Przy drogowskazie niedaleko Prampeka. Runa na wybrzeże Varantu od Asmunda prowadzi w inne miejsce. |
+| Na przełęcz do Ishtar | U Kabira albo w skrzyni w wieży przy bramie na przełęcz. |
+| Do miasta Ugar | Kupujemy ją u Iskry lub Amada. Znajdziemy ją też w skrzyni Tartarona. |
+| Do twierdzy Amarny | Kupujemy ją u Karima w Amarnie. |
+| Do wieży wojowników Beliara | W skrzyni na parterze wieży lub u Merwana. |
+| Do obozu koczowników | Dostajemy ją od Merkuriusa. Osobna runa do Saida nie liczy się do zadania. |
+| Do obozu w dolinie Aszdod | Sprzedaje ją Alfonso. Runa od Almansora prowadzi do wnętrza świątyni i nie zastąpi tej do obozu. |
+| Do doliny Aszdod | W skrzyni w wieży naprzeciwko przejścia do Aszdodu albo w skrzyni Alvareza. |
+| Do obozu orków Nemrosha | Przy kapliczce Beliara niedaleko tronu Nemrosha. |
+| Do ruin Tadmoru | Przy ruinach w pobliżu Gemnoka lub w jego ekwipunku. |
 
 #### Klątwa z Tadmoru {#klatwa-z-tadmoru}
 
@@ -987,7 +1070,7 @@ Amir, przywódca grupy koczowników za wieżą Malika, prosi nas o dostarczenie 
 
 #### Wilki wokół wieży {#wilki-wokol-wiezy}
 
-Merwan prosi nas o pozbycie się pustynnych wilków które przebywają za wieżą Malika. Po zabiciu 12 wilków wracamy do Merwana po nagrodę.
+Merwan prosi nas o pozbycie się wilków pustynnych za wieżą Malika. Zabijamy **wszystkie 12 wilków z tej watahy** i zabieramy z nich **12 skór wilka pustynnego**. Wracamy do Merwana, oddajemy mu skóry i odbieramy nagrodę.
 
 #### Duchy zmarłych {#duchy-zmarlych}
 

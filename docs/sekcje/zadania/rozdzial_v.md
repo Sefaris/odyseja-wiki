@@ -20,25 +20,26 @@ W tym rozdziale odwiedzisz wiele lokacji. Pamiętaj o dobrym przygotowaniu przed
 
 ### Zadania główne i powiązane {#zadania-glowne-i-powiazane}
 
+#### Okradnięcie Lorda Andre {#okradniecie-lorda-andre}
+
+Niezależnie od tego, czy pomagamy straży, czy złodziejom, po załatwieniu spraw w jaskini przemytników idziemy do Nagura. Zleca nam kradzież listu z domu Lorda Andre. Zanim tam wyruszymy, uczymy się u Trumana otwierania specjalnych zamków. Kradniemy Lordowi Andre klucz i otwieramy pokój na piętrze.
+
+Zabieramy list ze skrzyni, czytamy go i pokazujemy Nagurowi. Na jego polecenie odkładamy list do skrzyni, po czym wracamy do Nagura po nagrodę.
+
 #### Poznaj szefa {#spotkanie-z-szefem}
 
 W starszych opisach: „Spotkanie z szefem”.
 
 :::tip Wskazówka
 
-Podczas tego zadania rozpoczniemy bardzo ważny wątek [Widzący](/solucja/rozdzial-v/#widzacy), poprzez przeczytanie kartki w skrzyni w kanałach.
+W ukrytym pomieszczeniu w kanałach czytamy notatkę ze skrzyni. Rozpoczynamy w ten sposób ważny wątek [Widzący](/solucja/rozdzial-v/#widzacy).
 
 :::
 
-Po skończeniu zadań w jaskini przemytników, idziemy do:
+Od piątego rozdziału, po zakończeniu sprawy jaskini przemytników i [kradzieży listu](/solucja/rozdzial-v/#okradniecie-lorda-andre), możemy spotkać się z szefem gildii. Jeśli działamy dla straży, najpierw informujemy Wambo o kryjówce przemytników. Na obu ścieżkach rozmawiamy z Nagurem i wracamy do jaskini Waina.
 
-a) Współpraca ze strażą: Wambo, a następnie Nagura
-
-b) Droga złodziei: Nagura
-
-Mówi on nam o spotkaniu z szefem. Udajemy się do Waine'a, a naszym oczom ukazuje się szef gildii, Booze, który zleca nam dowiedzieć się, gdzie Rączka schował rudę (kolejne zadanie). Po zrobieniu tego zadania, wątek przemytników kończy się w sposób pokojowy, a Booze dzieli się z nami kilkoma wskazówkami.
-
-Jeśli zdecydujemy się wypuścić Rączkę lub działamy w imieniu Andre/Wambo, Booze nas zaatakuje i będziemy musieli się pozbyć przemytników z jaskini. Odblokowywuje to zadania poniżej
+* **Po stronie złodziei** Booze zleca nam przesłuchanie Rączki. Jeśli dowiemy się, gdzie ukrył rudę, i przekażemy tę wiadomość szefowi, zakończymy sprawę pokojowo i otrzymamy od niego kilka wskazówek. Jeśli uwolnimy Rączkę, czeka nas walka z Booze’em i przemytnikami.
+* **Po stronie straży** Booze od razu nas demaskuje. Pokonujemy go wraz z przemytnikami i przeszukujemy jego ciało.
 
 #### Zdobycz Rączki {#zdobycz-raczki}
 
@@ -46,11 +47,11 @@ Po pobiciu Rączki i uzyskaniu jego klucza oraz mapy, mamy możliwość zdobycia
 
 #### To ja jestem szefem! {#to-ja-jestem-szefem}
 
-Jak zabijemy Booze i przekażemy informacje Nagurowi to zostaniemy szefem gildii. Nagur wypłaca nam dolę raz na 7 dni. Po 10 wypłatach kończy się możliwość odbierania zysków. Kolejna rozmowa o doli zamyka zadanie.
+Jeśli po stronie złodziei uwolniliśmy Rączkę i zabiliśmy Booze’a, mówimy o tym Nagurowi. Zostajemy szefem gildii i co siedem dni możemy odbierać swoją dolę. Po dziesiątej wypłacie jeszcze raz pytamy Nagura o zyski, żeby zakończyć zadanie.
 
 :::info Informacja
 
-Poniższe questy dostępne są tylko jeśli od początku graliśmy po stronie straży.
+Poniższe zadania są dostępne tylko wtedy, gdy od początku pomagaliśmy straży.
 
 :::
 
@@ -60,13 +61,13 @@ Po zabiciu Booze'a czytamy notatkę z jego ciała i idziemy do jednego domu, kt
 
 #### Osąd {#osad}
 
-Gildia Złodziei będzie sądzona. My jesteśmy wezwani jako świadkowie w sądzie. Wezwanie przekaże nam w ratuszu Cornelius. Zeznania mmamy złożyć jutro o godzinie 13 w górnym mieście, na placu po prawej stronie, przed domem sędziego. Jeśli nie zjawimy się bez usprawiedliwienia, to zostaniemy ukarani grzywną. Po przesłuchaniu udajemy się do Lorda Andre. W domu sędziego znajdziemy klucz do wieży nr 9 a w samej wieży list, z którym możemy iść do sędziego lub Andre. Sędzia będzie chciał nas przekupić eliksirem siły (zadanie zostanie zepsute), lecz my przekupni nie jesteśmy. Odmawiamy i idziemy do Lorda Andre.
+Gildia Złodziei będzie sądzona. My jesteśmy wezwani jako świadkowie w sądzie. Wezwanie przekaże nam w ratuszu Cornelius. Zeznania mamy złożyć jutro o godzinie 13 w górnym mieście, na placu po prawej stronie, przed domem sędziego. Jeśli nie zjawimy się bez usprawiedliwienia, to zostaniemy ukarani grzywną. Po przesłuchaniu udajemy się do Lorda Andre. W domu sędziego znajdziemy klucz do wieży nr 9 a w samej wieży list, z którym możemy iść do sędziego lub Andre. Sędzia będzie chciał nas przekupić eliksirem siły (zadanie zostanie zepsute), lecz my przekupni nie jesteśmy. Odmawiamy i idziemy do Lorda Andre.
 
 #### Zamknięty pokój {#zamkniety-pokoj}
 
 W skrzyni Booze'a w górnym mieście znajduje się klucz, który prowadzi do ukrytego pomieszczenia w kanałach. Wejście znajduje się na ścianie, wystarczy kliknąć w odpowiednim miejscu na zamek. Na kamiennym słupie znajduje się żelazny pierścień, który należy przełączyć. W następnym pomieszczeniu również szukamy pierścienia, który otwiera drewnianą klapę w podłodze, pod którą siedzi Rączka.
 
-Jeśli przy rozmowie z nim nie przyznamy się do bycia żołnierzem króla, zgadza się on skupować pod nas złote naczynia i puchary, pod warunkiem, że nie wydamy go Andre. Jeśli natomiast zdecydujemy się go wydać, idziemy do Wambo i otrzymujemy nagrodę.
+Jeśli przy rozmowie z nim nie przyznamy się do bycia żołnierzem króla, zgadza się on skupować od nas złote naczynia i puchary, pod warunkiem, że nie wydamy go Andre. Jeśli natomiast zdecydujemy się go wydać, idziemy do Wambo i otrzymujemy nagrodę.
 
 #### Informator {#informator}
 
@@ -78,25 +79,13 @@ Kiedy powiemy mu że Booze nie żyje, ten nas atakuje, a my idziemy do Wambo po 
 
 Rączka zleca nam dostarczenie mu dziennika Kruka, który znajduje się w jego pokoju w zamku w Górniczej Dolinie. Dowiadujemy się z niego, że poszukuje on szponu beliara, więc wracamy do Świątyni Adanosa znaleźć zwłoki Kruka (o ile jeszcze tego nie zrobiliśmy). Wracamy do Rączki i quest się kończy.
 
-#### Okradnięcie Lorda Andre {#okradniecie-lorda-andre}
-
-Po zakończeniu zadań w jaskini przemytników, Nagur zleca nam kradzież listu z magazynku Lorda Andre. Należy ukraść mu klucz i otworzyć pokój na piętrze.
-
-Zabieramy stamtąd rzeczy, czytamy list i idziemy do Nagura, który każe nam odnieść list z powrotem do skrzyni. Po wszystkim wracamy do Nagura i odbieramy nagrodę.
-
-:::info Informacja
-
-Na tym kończy się wątek Gildii Złodziei.
-
-:::
-
 ## Jarkendar {#jarkendar}
 
 ### Zadania główne i powiązane {#jarkendar-zadania-glowne-i-powiazane}
 
 #### Widzący {#widzacy}
 
-Podczas rozwiązywania zadań dla złodziei, dostajemy się do ukrytego pokoju, gdzie w jednej ze skrzyń znajdziemy notatkę. Musimy znaleźć kilka takich notatek, które ukryte są w skrzyniach, których lokalizacje są pokazane na mapie. Ostatnia notatka wysyła nas do Jarkendaru, gdzie należy udać się na nowe tereny, które są naprzeciwko wyjścia ze świątyni z portalem. W niewielkich ruinach znajdujemy Amenofisa, który pyta nas czemu go poszukujemy. Jedyną poprawną odpowiedzią jest "Poszukuję wiedzy".
+W ukrytym pokoju w kanałach Khorinis znajdujemy w skrzyni notatkę. Kolejnych szukamy w skrzyniach zaznaczonych na mapie. Ostatnia notatka kieruje nas do Jarkendaru. Wychodzimy ze świątyni z portalem i ruszamy prosto na nowe tereny. W niewielkich ruinach spotykamy Amenofisa. Na pytanie, dlaczego go szukamy, odpowiadamy **„Szukam wiedzy.”**
 
 Następnie Amenofis udziela nam poniższych zadań. Samo zadanie kończy się po okazaniu Amenofisowi Szponu Beliara i Niebiańskiej Tarczy.
 
@@ -110,7 +99,7 @@ Odpowiedzi na pytania, po których quest zostaje zakończony.
 4. Beliar
 5. Adanos
 6. Magowie Ognia
-7. Nie wiem
+7. Tego nie mogę wiedzieć.
 
 #### Szpon Beliara {#szpon-beliara}
 
@@ -165,11 +154,11 @@ Amenofis zleca nam znalezienie ukrytej świątyni w Varancie. Najpierw musimy si
 
 Amenofis prosi nas o pomoc goblinowi Prazkazowi, który został wygnany ze swojego klanu. Idziemy za Prazkazem do wodza jego klanu, który zleca nam kolejne zadania.
 
-Po wszystkim Krazmas przyjmuje Prazkaza do plemienia, a my wracamy do Amenofisa i odbieramy nagrodę.
+Krazmaz przyjmuje Prazkaza do plemienia, a my wracamy do Amenofisa po nagrodę.
 
 #### Pojedynek z goblinem {#pojedynek-z-goblinem}
 
-Otrzymujemy zwój przemiany w czarnego goblina, przemieniamy się i idziemy porozmawiać z goblinem na arenie, a następnie go pokonujemy. Po wszystkim wracamy do Krazmaza i zadanie się kończy.
+Korzystamy z otrzymanego zwoju przemiany w czarnego goblina. Na arenie rozmawiamy z Brozkazem i pokonujemy go w pojedynku. **Nie dobijamy Brozkaza!** Jego śmierć oznacza porażkę zarówno w pojedynku, jak i w zadaniu [Prazkaz potrzebuje pomocy](/solucja/rozdzial-v/#prazkaz-potrzebuje-pomocy). Po walce wracamy do Krazmaza.
 
 #### Przyjacielska przysługa {#przyjacielska-przysluga}
 
@@ -207,11 +196,11 @@ Zadanie rozpoczynamy u strażnika świątyni w Aszdodzie. Do środka wpuści nas
 
 #### Audiencja u Almansora {#audiencja-u-almansora}
 
-Almansor nie będzie chciał z nami rozmawiać, więc udajemy się do jego sługi Alvaresa, który zleca nam zdobycie uznania miejscowych. Robimy misje [Myśliwi w Aszdodzie](/solucja/rozdzial-v/#mysliwi-w-aszdodzie), [Kradzież w Aszdodzie](/solucja/rozdzial-v/#kradziez-w-aszdodzie), [Arena w Aszdodzie](/solucja/rozdzial-v/#arena-w-aszdodzie) oraz [Tangrok i Krushok](/solucja/rozdzial-v/#tangrok-i-krushok), po czym zgadza się on na rozmowę z czarnym magiem.
+Almansor nie będzie chciał z nami rozmawiać, więc udajemy się do jego sługi Alvareza, który zleca nam zdobycie uznania miejscowych. Robimy misje [Myśliwi z Aszdodu](/solucja/rozdzial-v/#mysliwi-w-aszdodzie), [Kradzież w Aszdodzie](/solucja/rozdzial-v/#kradziez-w-aszdodzie), [Arena w Aszdodzie](/solucja/rozdzial-v/#arena-w-aszdodzie) oraz [Tangrok i Krushok](/solucja/rozdzial-v/#tangrok-i-krushok), po czym zgadza się on na rozmowę z czarnym magiem.
 
 #### Zaginiona lustrzana tarcza {#zaginiona-lustrzana-tarcza}
 
-Quest dostaniemy jeśli mamy w ekwipunku **Almanach opętanych Skelrona**. Nie musimy ubiegać o uznanie miejscowych a znaleźć fragmenty lustrzanej tarczy. Trzy kawałki znajdują się w jaskini lawy, niedaleko wioski rybackiej w Khorinis. Czwarty w skarbcu klasztornym, ostatni na cmentarzu obok karczmy Orlana.
+Jeśli mamy przy sobie **Almanach opętanych Skelrona**, możemy uzyskać audiencję u Almansora bez zdobywania uznania mieszkańców. Alvarez prosi nas o pięć fragmentów lustrzanej tarczy. Trzy znajdujemy w jaskini z lawą niedaleko wioski rybackiej na Khorinis, czwarty w skarbcu klasztornym, a ostatni na cmentarzu obok karczmy Orlana. Oddajemy wszystkie fragmenty Alvarezowi i wracamy do niego najwcześniej następnego dnia po zgodę na rozmowę z Almansorem.
 
 #### Kradzież w Aszdodzie {#kradziez-w-aszdodzie}
 
@@ -219,7 +208,11 @@ Suef skarży się nam na znikające bagienne ziele. Oskarża on niewolnika Ferna
 
 #### Tangrok i Krushok {#tangrok-i-krushok}
 
-Rozmawiamy z Tangrokiem przy wejściu do Doliny Aszdodu, po czym idziemy do Krushoka w głównym domu w Aszdodzie i wracamy do Tangroka. Następnie zostajemy wysłani do Wambeka, który początkowo nie mówi nam nic ciekawego. Po informacji od Tangroka, że Wambek lubi wypić, wybieramy opcję „Daj cztery butelki” (łącznie musimy mieć 5 w eq). Upity ork odsyła nas do Czampoka w Ugarze. Dla Czampoka zabijamy aligatory w jeziorku koło łowców lwów i przynosimy mu 12 zębów, za co otrzymujemy dowód zdrady Krushoka. Z listem idziemy do Shak-Arosha, który degraduje Krushoka. Wracamy do Tangroka, koniec zadania.
+Rozmawiamy z Tangrokiem przy wejściu do Doliny Aszdodu, po czym idziemy do Krushoka w głównym domu w Aszdodzie i wracamy do Tangroka. Następnie zostajemy wysłani do Wambeka, który początkowo nie mówi nam nic ciekawego.
+
+Kiedy Tangrok zdradzi nam, że Wambek lubi wypić, wracamy do orka z **co najmniej 6 butelkami rumu**. Z mniejszym zapasem nie będziemy mogli go poczęstować. Gdy wypije pierwszą butelkę, wybieramy „Daj cztery butelki”. W sumie zużyjemy pięć butelek.
+
+Upity ork odsyła nas do Czampoka w Ugarze. Zabijamy dla niego aligatory w jeziorku koło łowców lwów i przynosimy mu 12 zębów. Dostajemy dowód zdrady Krushoka. Z listem idziemy do Shak-Arosha, który degraduje Krushoka. Wracamy do Tangroka i kończymy zadanie.
 
 :::tip Wskazówka
 
@@ -237,15 +230,19 @@ Kupiec Selim zleca nam rozeznać się w sytuacji myśliwych w dolinie. Udajemy s
 
 #### Arena w Aszdodzie {#arena-w-aszdodzie}
 
-Ibrahim organizuje walki na arenie. Płacimy mu 250 złota i wyzywamy na pojedynek kolejno Ramona, Gor Na Rano i Sandro. Po powaleniu każdego z nich należy z nimi porozmawiać i udać się do Ibrahima. Po tych trzech walkach znowu go zagadujemy, a on proponuje nam pojedynek z orkiem. Płacimy mu 1000 złota, pokonujemy orka i go dobijamy (KONIECZNIE PRZY PIERWSZEJ WALCE). Po wszystkim idziemy do Ibrahima po nagrodę i do Wambeka, aby zaprowadził nas do szamana.
+Za każdy z pierwszych trzech pojedynków płacimy Ibrahimowi **250 sztuk złota**. Naszymi przeciwnikami są kolejno Ramon, Gor Na Ran i Sandro. Po każdej walce rozmawiamy z pokonanym i wracamy do Ibrahima.
+
+Za walkę z mistrzem areny płacimy 1000 sztuk złota. Naszym przeciwnikiem jest ork Krumpek. **Musimy go dobić już podczas pierwszej walki.** Odbieramy od Ibrahima miecz i 1000 sztuk złota, po czym prosimy Wambeka, żeby zaprowadził nas do szamana.
 
 #### Składniki dla Alvareza {#skladniki-dla-alvareza}
 
-Alvarez wysyła nas do nowicjuszy w obozie Nemrosha, aby przynieść mu jego dostawę ziół. Rozmawiamy z Marquezem, któremu nie udało się zdobyć potrzebnych roślin.
+Alvarez wysyła nas po dostawę ziół do nowicjuszy w obozie Nemrosha. Od Markesa dowiadujemy się, że nie zdołał zebrać potrzebnych roślin. Alvarezowi zanosimy następujące składniki.
 
-Przynosimy mu 10 roślin leczniczych, 5 ziół leczniczych, 5 korzeni leczniczych, 10 ognistych pokrzyw, 5 ognistych ziół, 5 ognistych korzeni, goblinią jagodę, smoczy korzeń, 3 zębate ziela, szczaw królewski i 5 rdestów polnych. Wracamy do Marqueza, który odsyła nas do Alvareza u którego odbieramy nagrodę.
+* 10 roślin leczniczych, 5 sztuk ziela leczniczego i 5 korzeni leczniczych,
+* 10 ognistych pokrzyw, 5 sztuk ognistego ziela i 5 ognistych korzeni,
+* 3 zębate ziela.
 
-Alvarez ginie przy odbiciu Aszdodu, więc odzyskamy swoje rośliny stałe.
+Jeśli przed oddaniem dostawy mamy też goblinie jagody, smoczy korzeń, szczaw królewski i 5 rdestów polnych, warto jeszcze raz porozmawiać z Markesem. Dostaniemy od niego 50 sztuk złota i zachowamy wszystkie rośliny. Alvarez odbiera tylko składniki z listy i płaci nam 200 sztuk złota.
 
 #### Interesy w Aszdodzie {#interesy-w-aszdodzie}
 
@@ -287,9 +284,11 @@ Igranie z Asasynami jest nierozsądne przed zakończeniem spraw w Aszdod. Lepiej
 
 #### Nauka czarnej magii {#nauka-czarnej-magii}
 
-Po otrzymaniu pozwolenia na wejście do Świątyni Aszdodu, musimy wykonać misje dla czarnych magów, co zleca nam Almansor. Idziemy do Tartarona, który odsyła nas do Almansora w Aszdodzie ([Kości szkieletów](/solucja/rozdzial-v/#kosci-szkieletow)), Charona w Ugarze ([Serca ognistych golemów](/solucja/rozdzial-v/#serca-ognistych-golemow)) oraz Belazara w Armanie ([Upiorne demony](/solucja/rozdzial-v/#upiorne-demony)).
+Zadanie otrzymujemy od Tartarona po załatwieniu sprawy Skelrona. W trakcie starań o [dostęp do świątyni](/solucja/rozdzial-v/#dostep-do-swiatyni) przechodzimy trzy próby. Wykonujemy [Kości szkieletów](/solucja/rozdzial-v/#kosci-szkieletow) dla Almansora w Aszdodzie, [Serca ognistych golemów](/solucja/rozdzial-v/#serca-ognistych-golemow) dla Charona w Ugarze i [Upiorne demony](/solucja/rozdzial-v/#upiorne-demony) dla Belazara w Armanie. Wracamy do Tartarona po awans i szatę czarnego maga. Dopiero wtedy Almansor pozwoli nam wejść do świątyni.
 
-Po rozprawieniu się z zadaniami udajemy się do Amru i robimy dla niego zadanie [Prasmok](/solucja/rozdzial-v/#prasmok). Po tym zadaniu nauczy on nas języka czarnych magów, którego koniecznie się uczymy. Udajemy się teraz do Almansora i kradniemy mu klucz do biblioteki. Przechodzimy przez bibliotekę dostając się do kolejnych pomieszczeń za pomocą przełączników, a quest kończy się po przeczytaniu ostatniej księgi.
+Wykonujemy dla Amru zadanie [Prasmok](/solucja/rozdzial-v/#prasmok) i uczymy się u niego pisma czarnych magów. Już przy pierwszej lekcji dostajemy klucz do biblioteki. Po opanowaniu trzeciego poziomu pisma możemy wypytać Almansora o jego tajemnice.
+
+Kiedy Almansor zapyta, skąd wiemy o kościanych wojownikach, wybieramy **„Tartaron wysłał mnie do Skelrona.”** Ta odpowiedź kończy zadanie. Pozostałe zdradzą nas przed asasynami.
 
 #### Kości szkieletów {#kosci-szkieletow}
 
@@ -301,7 +300,7 @@ Charon chce, abyśmy przynieśli mu 5 serc ognistych golemów. Golemy można spo
 
 #### Upiorne demony {#upiorne-demony}
 
-Belazar chce, abyśmy zabili 7 upiornych demonów pustyni. Można je znaleźć gdzieś pomiędzy Przełęczą, a wieżą strażniczą wojowników Beliara. Po przekazaniu informacji o ich zabiciu, quest zostaje zaliczony.
+Belazar zleca nam zabicie siedmiu upiornych demonów pustyni. Szukamy ich między przełęczą a wieżą strażniczą wojowników Beliara. Przeszukujemy ciała demonów i zabieramy przynajmniej jeden **Zagadkowy kryształ**. Dopiero z nim możemy zameldować Belazarowi wykonanie zadania.
 
 #### Prasmok {#prasmok}
 
@@ -313,7 +312,7 @@ Można na niego użyć zmniejszenia potwora, co znacznie ułatwia sprawę. Z krw
 
 Po ukończeniu tego questa rozpocznie się 6 rozdział, a co za tym idzie, zajdzie wiele nieodwracalnych zmian na innych wyspach. Dodatkowo wszyscy orkowie i asasyni stają się agresywni. W związku z tym zaleca się załatwić wszystkie możliwe sprawy, przed rozmową z Baal Handsharem.
 
-Od Almansora dowiadujemy się o Grobowcu Baal Handshara, znajdującym się w górach Aszdodu. Musimy wykonać misje od Amru, nauczyć się języka czarnych magów i uzyskać dostęp do biblioteki, zanim powie on nam o tym coś więcej. Kradniemy Almansorowi klucz i udajemy się do biblioteki.
+Po opanowaniu trzeciego poziomu pisma czarnych magów i zakończeniu [Nauki czarnej magii](/solucja/rozdzial-v/#nauka-czarnej-magii) pytamy Almansora o grobowiec Baal Handshara w górach Aszdodu. W trakcie rozmowy automatycznie zdobywamy klucz do **skrzyni Almansora**. Do biblioteki wchodzimy kluczem od Amru. Kolejne przejścia otwieramy za pomocą przełączników i czytamy znalezione księgi.
 
 Zagadka jest dosyć intuicyjna, w dwóch miejscach należy użyć przemian.
 
@@ -407,4 +406,4 @@ Po rozmowie z Baal Handsharem, udajemy się do Arama, który zleca nam pozbycie 
 
 #### Wskazówka Kuternogi {#wskazowka-kuternogi}
 
-Patrz [Złoto Piratów](/solucja/rozdzial-ii/#zloto-piratow)
+Zadanie rozpoczynamy już [w czwartym rozdziale u Pajka](/solucja/rozdzial-iv/#notatka-krzywobrodego), w trakcie poszukiwań [złota piratów](/solucja/rozdzial-ii/#zloto-piratow). Po przeczytaniu wskazówki wracamy do Pajka. Możemy go okłamać lub wyznać prawdę. Obie odpowiedzi kończą zadanie, więc nie zabijamy go przed rozmową.
